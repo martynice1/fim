@@ -5,3 +5,7 @@ src/*.o
 # generated
 baseline*.txt
 demo/
+
+# generated
+baseline*.txt
+demo/
