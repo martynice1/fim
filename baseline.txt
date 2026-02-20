@@ -1,5 +1,0 @@
-# fim-baseline v1
-# root: /Users/martyobrocki/fim/demo
-# created_utc_epoch: 1771547864
-a.txt	5891b5b522d5df086d0ff0b110fbd9d21bb4fc7163af34d08286a2e846f6be03	6	1771547845
-b.txt	e258d248fda94c63753607f7c4494ee0fcbe92f1a76bfdac795c9d84101eb317	6	1771547854

@@ -1,3 +1,7 @@
 fim
 src/*.o
 .DS_Store
+
+# generated
+baseline*.txt
+demo/
